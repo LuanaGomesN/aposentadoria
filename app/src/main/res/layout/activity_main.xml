@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_marginTop="40dp"
+    tools:context=".MainActivity"
+    android:background="@color/blue">
+
+    <Spinner
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:padding="8dp"
+        android:id="@+id/spinnerGenero"
+        android:layout_marginTop="20dp"
+    />
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:padding="8dp"
+        android:hint="Digite a idade"
+        android:id="@+id/editTextNome"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:maxLength="3"
+        android:inputType="number"
+        android:digits="1234567890"
+        />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Calcular"
+        android:id="@+id/buttonCalcular"
+        android:backgroundTint="@color/aqua"
+        android:fontFamily="@font/fonte"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:padding="8dp"
+        android:drawableRight="@drawable/calendario"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:id="@+id/textViewResultado"
+        android:textSize="16sp"
+        android:gravity="center_horizontal"
+        android:layout_marginBottom="10dp"
+        android:fontFamily="@font/fonte"
+        android:textColor="@color/black"
+        android:backgroundTint="@color/black"
+        android:padding="8dp"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:id="@+id/textViewAluna"
+        android:textSize="16sp"
+        android:text="@string/name"
+        android:gravity="center_horizontal"
+        android:layout_marginBottom="10dp"
+        android:fontFamily="@font/fonte"
+        android:textColor="@color/black"
+        android:backgroundTint="@color/black"
+        android:padding="8dp"
+        />
+</LinearLayout>
